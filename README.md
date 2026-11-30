@@ -25,7 +25,6 @@ Tudo o que muda por campanha está em **`src/data/site.ts`**:
 | Campo | O que é |
 | --- | --- |
 | `ctaUrl` | destino real dos botões "Quero analisar meu surf" |
-| `betaUntil` | data que aparece em "Grátis até \_\_\_" (seção 08 e CTA final) |
 | `instagram` | link do rodapé |
 | `contactEmail` | e-mail do rodapé |
 
